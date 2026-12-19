@@ -28,7 +28,13 @@ PS C:\Users\demiana\Desktop\inter_nextera\experment_1-2>
 ==================================================================================================================================================
 
 
-Experiment: Shallow Copy Failure
+# Test Log — Python Copying Experiment
+
+## Environment
+
+Python Version: 3.12.0
+
+## Experiment 1 — Shallow Copy
 
 Command:
 python -m unittest test_shallow_snapshot -v
@@ -47,9 +53,14 @@ FAIL (failures=1)
 
 Explanation:
 The test failed intentionally because customer.copy()
-creates a shallow copy. The outer dictionaries are
-different objects, but their nested tags lists are shared.
+creates a shallow copy.
+
+The outer dictionaries are different objects,
+but their nested tags lists are shared.
+
+When "New" was appended to the original tags list,
+the snapshot reflected the same change.
 
 Conclusion:
-A shallow copy cannot guarantee an independent snapshot
-when the record contains nested mutable objects.
+Shallow copying does not provide an independent
+snapshot when nested mutable objects are present.
