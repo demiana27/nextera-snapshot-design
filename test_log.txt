@@ -1,0 +1,25 @@
+-------------------------------for the shaloow copy -----------------------------------------------------------------------------
+
+
+
+PS C:\Users\demiana\Desktop\inter_nextera\experment_1-2> python -m unittest experiments/test_shallow_snapshot.py -v
+experiments/test_shallow_snapshot (unittest.loader._FailedTest.experiments/test_shallow_snapshot) ... ERROR
+
+======================================================================
+ERROR: experiments/test_shallow_snapshot (unittest.loader._FailedTest.experiments/test_shallow_snapshot)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: experiments/test_shallow_snapshot
+Traceback (most recent call last):
+  File "C:\Users\demiana\AppData\Local\Programs\Python\Python312\Lib\unittest\loader.py", line 129, in loadTestsFromName
+    module = __import__(module_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'experiments/test_shallow_snapshot'
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (errors=1)
+PS C:\Users\demiana\Desktop\inter_nextera\experment_1-2> 
+
+==================================================================================================================================================
