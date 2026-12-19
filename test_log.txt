@@ -1,25 +1,28 @@
--------------------------------for the shaloow copy -----------------------------------------------------------------------------
+-------------------------------for the shallow copy -----------------------------------------------------------------------------
 
-
-
-PS C:\Users\demiana\Desktop\inter_nextera\experment_1-2> python -m unittest experiments/test_shallow_snapshot.py -v
-experiments/test_shallow_snapshot (unittest.loader._FailedTest.experiments/test_shallow_snapshot) ... ERROR
+PS C:\Users\demiana\Desktop\inter_nextera\experment_1-2> python -m unittest test_shallow_snapshot -v
+test_shallow_copy_should_preserve_original_tags (test_shallow_snapshot.SnapshotExperiment.test_shallow_copy_should_preserve_original_tags) ... FAIL
 
 ======================================================================
-ERROR: experiments/test_shallow_snapshot (unittest.loader._FailedTest.experiments/test_shallow_snapshot)
+FAIL: test_shallow_copy_should_preserve_original_tags (test_shallow_snapshot.SnapshotExperiment.test_shallow_copy_should_preserve_original_tags)
 ----------------------------------------------------------------------
-ImportError: Failed to import test module: experiments/test_shallow_snapshot
 Traceback (most recent call last):
-  File "C:\Users\demiana\AppData\Local\Programs\Python\Python312\Lib\unittest\loader.py", line 129, in loadTestsFromName
-    module = __import__(module_name)
-             ^^^^^^^^^^^^^^^^^^^^^^^
-ModuleNotFoundError: No module named 'experiments/test_shallow_snapshot'
+  File "C:\Users\demiana\Desktop\inter_nextera\experment_1-2\test_shallow_snapshot.py", line 19, in test_shallow_copy_should_preserve_original_tags
+    self.assertEqual(
+AssertionError: Lists differ: ['VIP', 'Active', 'New'] != ['VIP', 'Active']
 
+First list contains 1 additional elements.
+First extra element 2:
+'New'
+
+- ['VIP', 'Active', 'New']
+?                 -------
+
++ ['VIP', 'Active']
 
 ----------------------------------------------------------------------
-Ran 1 test in 0.000s
+Ran 1 test in 0.002s
 
-FAILED (errors=1)
+FAILED (failures=1)
 PS C:\Users\demiana\Desktop\inter_nextera\experment_1-2> 
-
 ==================================================================================================================================================
